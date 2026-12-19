@@ -14,23 +14,9 @@
 
 ## ✦ about me
 
-I'm a Data Science undergrad at **ABES Engineering College** (B.Tech CSE, 2023–27) who likes building AI systems that do real work: agents that read hundreds of articles a day, RAG apps that cite their sources, and data pipelines with tests and data contracts. I care about the unglamorous parts too (evals, validation, Docker), so my projects run outside my laptop.
+I'm studying computer science and data science at **ABES Engineering College** (2023–27). I build tools that help people check where an answer came from, whether it’s a page in a syllabus, a company filing or a row in a dataset.
 
-```python
-class ApurvSharma:
-    role      = "AI & Data Engineer (in the making)"
-    education = "B.Tech CSE (Data Science) @ ABES Engineering College, 2023-27"
-    location  = "Ghaziabad, India"
-    builds    = ["LLM agents", "RAG systems", "ETL pipelines", "analytics APIs"]
-    learning  = ["agentic AI systems", "system design for AI apps", "AWS deployment"]
-    open_to   = "AI Engineering · Data Engineering · Analytics internships"
-
-    def say_hi(self):
-        return "Thanks for stopping by! Let's build something that ships."
-```
-
-> [!TIP]
-> **Open to internships** in AI Engineering, Data Engineering and Analytics. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/apurv-sharma-ds/) or [email](mailto:apurvsharma0514@gmail.com).
+**Open to internships** in AI engineering, data engineering and analytics.
 
 ## ✦ featured projects
 
@@ -42,6 +28,10 @@ class ApurvSharma:
   <a href="https://github.com/ApurvSharma05/CAPE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cape-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-cape-light.svg"><img alt="CAPE: turns company names into evidence-cited business profiles by finding and crawling each website asynchronously, then exporting an audit-ready Excel workbook" src="assets/card-cape-dark.svg" width="49%"></picture></a>
   <a href="https://github.com/ApurvSharma05/ALFA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-alfa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-alfa-light.svg"><img alt="ALFA: turns annual-report PDFs into Excel fact-sheets; Gemini extracts, Pydantic validates and a human reviews before export" src="assets/card-alfa-dark.svg" width="49%"></picture></a>
 </p>
+
+**[Smart Retail Inventory](https://github.com/ApurvSharma05/Smart-Retail-Inventory-System)** · Demand forecasts and reorder alerts for 500 products. [Compare forecast errors](https://github.com/ApurvSharma05/Smart-Retail-Inventory-System/blob/main/reports/experiments.csv) on the partly simulated dataset.
+
+**[Try ReadGood](https://readgood-etld.onrender.com)** · Search for a book and build a reading shelf. The server may take a minute to start.
 
 <details>
 <summary><b>more things I've built</b></summary>
